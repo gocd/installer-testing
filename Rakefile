@@ -166,7 +166,6 @@ end
 
 task :test_installers do |t|
   boxes = [
-    DebianLikeDistro.new('ubuntu', '22.04', t.name),
     DebianLikeDistro.new('ubuntu', '24.04', t.name),
     DebianLikeDistro.new('ubuntu', '26.04', t.name),
     DebianLikeDistro.new('debian', '13-slim', t.name),
@@ -190,7 +189,6 @@ end
 
 task :upgrade_tests do |t|
   upgrade_boxes = [
-    DebianLikeDistro.new('ubuntu', '22.04', t.name),
     DebianLikeDistro.new('ubuntu', '24.04', t.name),
     DebianLikeDistro.new('ubuntu', '26.04', t.name),
     DebianLikeDistro.new('debian', '13-slim', t.name),
